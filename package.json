@@ -1,0 +1,9 @@
+{
+  "name": "alireza-showoff",
+  "version": "1.0.0",
+  "description": "Simple JS portfolio page with typing effect and VS Code-like styling.",
+  "private": true,
+  "scripts": {
+    "start": "echo \"Open index.html in your browser to view the page.\""
+  }
+}
